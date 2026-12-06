@@ -1,0 +1,10 @@
+{
+  "name": "iam-analyze",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本地 IAM 策略最小权限分析器（M0 骨架）",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/iamaudit.js && node --check src/parse.js && node --check src/rules.js && node --check src/suggest.js && node --check src/report.js && node --check src/cli.js"
+  }
+}
